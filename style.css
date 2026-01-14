@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+button {
+  margin: 100px;
+  width: 200px;
+  height: 50px;
+  border: 1px solid white;
+  background-color: lightcoral;
+  color: white;
+  font-size: 18px;
+  transition: all 500ms;
+  transition-delay: 300ms;
+}
+
+button:hover {
+  cursor: pointer;
+  border: 1px solid lightcoral;
+  background-color: white;
+  color: lightcoral;
+}
+
+button:hover ~ .box {
+  transform: translateX(0);
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: lightblue;
+  transform: translateX(-150px);
+  transition: all 500ms ease;
+}
